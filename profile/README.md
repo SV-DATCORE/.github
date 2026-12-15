@@ -16,25 +16,11 @@
 
 SV DATCORE est une entreprise technologique haïtienne, basée à Delmas. Nous concevons des simulations de formation, des visites virtuelles et de la 3D interactive qui s'ouvrent dans le navigateur d'un téléphone, sans application ni casque. Nous développons aussi les logiciels qui les font fonctionner.
 
-## Projets livrés
+## Réalisations
 
-### [Artisan Nexus](https://svdatcore.com/fr/realisations/artisan-nexus)
+Nous concevons, livrons et faisons évoluer des projets pour nos clients, et nous développons aussi nos propres outils. Chaque projet livré a sa fiche sur notre site : le besoin, la solution, les chiffres et les expertises mobilisées.
 
-Place de marché des créateurs haïtiens, pour Haïti et la diaspora. Nous avons repris une plateforme existante (API Laravel, site Next.js), corrigé sa sécurité après un audit et refait son design et ses parcours mobiles. Les acheteurs paient par MonCash ou par carte, en gourdes ou en dollars. Quatre fonctions d'IA aident à rédiger les fiches produits, à chercher en langage naturel, à choisir un article et à détecter la fraude.
-
-<sub>10 semaines · livré en novembre 2026 · plus de 4 900 tests automatisés · <a href="https://artisan-nexus.com">artisan-nexus.com</a></sub>
-
-### [Fondation Jean et Marie](https://svdatcore.com/fr/realisations/fondation-jean-et-marie)
-
-Site en français et en anglais d'un orphelinat haïtien, avec une plateforme de gestion de 12 modules pour son équipe. Chaque membre du personnel n'accède qu'à ce que son rôle autorise, la connexion exige une double authentification et les actions sensibles sont consignées dans un journal d'audit.
-
-<sub>4 semaines · livré en octobre 2026 · plus de 550 tests automatisés · <a href="https://www.fondationjeanetmarie.org">fondationjeanetmarie.org</a></sub>
-
-## Open source
-
-### [Orbit](https://github.com/SV-DATCORE/datcore-orbit)
-
-Barre de bureau personnalisable pour Windows 10 et 11 : applications épinglées et ouvertes, recherche, contrôle des médias, informations système et widgets. L'interface existe en 14 langues. Orbit est écrit en Rust et en TypeScript avec Tauri et React, sous licence MIT. Pour l'essayer, [compilez-le depuis les sources](https://github.com/SV-DATCORE/datcore-orbit#build-from-source).
+**[Voir nos réalisations](https://svdatcore.com/fr/realisations)**
 
 ## Ce que nous faisons
 

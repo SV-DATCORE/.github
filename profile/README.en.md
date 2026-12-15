@@ -16,25 +16,11 @@
 
 SV DATCORE is a Haitian technology company based in Delmas. We build training simulations, virtual tours and interactive 3D that open in a phone's browser, with no app or headset. We also write the software that runs them.
 
-## Shipped projects
+## Our work
 
-### [Artisan Nexus](https://svdatcore.com/en/realisations/artisan-nexus)
+We design, deliver and improve projects for our clients, and we build our own tools too. Every delivered project has a case study on our website: the need, the solution, the figures and the expertise involved.
 
-A marketplace for Haitian makers, serving Haiti and the diaspora. We took over an existing platform (Laravel API, Next.js site), fixed its security after an audit, and redesigned the interface and the mobile journeys. Buyers pay with MonCash or by card, in gourdes or US dollars. Four AI features help write product listings, search in natural language, choose an item and detect fraud.
-
-<sub>10 weeks · delivered November 2026 · more than 4,900 automated tests · <a href="https://artisan-nexus.com">artisan-nexus.com</a></sub>
-
-### [Fondation Jean et Marie](https://svdatcore.com/en/realisations/fondation-jean-et-marie)
-
-A French and English website for a Haitian orphanage, with a 12-module management platform for its team. Staff only reach what their role allows, sign-in requires two-factor authentication, and sensitive actions are recorded in an audit log.
-
-<sub>4 weeks · delivered October 2026 · more than 550 automated tests · <a href="https://www.fondationjeanetmarie.org">fondationjeanetmarie.org</a></sub>
-
-## Open source
-
-### [Orbit](https://github.com/SV-DATCORE/datcore-orbit)
-
-A customizable desktop bar for Windows 10 and 11, with pinned and running apps, search, media controls, system information and widgets. The interface comes in 14 languages. Orbit is written in Rust and TypeScript with Tauri and React, under the MIT license. To try it, [build it from source](https://github.com/SV-DATCORE/datcore-orbit#build-from-source).
+**[See our work](https://svdatcore.com/en/realisations)**
 
 ## What we do
 
