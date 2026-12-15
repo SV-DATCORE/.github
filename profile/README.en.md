@@ -38,7 +38,3 @@ We design, deliver and improve projects for our clients, and we build our own to
 The first call lasts 30 minutes to 2 hours, with no commitment. You then receive a written proposal within 5 business days, followed by a mockup or clickable prototype to test before development starts. We work in 2-week sprints with a demo every week.
 
 Write to [contact@svdatcore.com](mailto:contact@svdatcore.com) or use the [contact form](https://svdatcore.com/en/contact). We reply within 24 hours on business days.
-
-## Where the name comes from
-
-"SV" stands for Saint-Vil, the name of the founder, [Angie-Reyna Leddycia Saint-Vil](https://github.com/Leddycia). "DatCore" combines Digital, Architecture, Technology and Core. The project started in Delmas as Lakou Systems.

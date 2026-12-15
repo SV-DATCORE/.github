@@ -38,7 +38,3 @@ Nous concevons, livrons et faisons évoluer des projets pour nos clients, et nou
 Le premier échange dure de 30 minutes à 2 heures et n'engage à rien. Vous recevez ensuite une proposition écrite sous 5 jours ouvrables, puis une maquette ou un prototype cliquable à tester avant le développement. Nous avançons par sprints de 2 semaines, avec une démonstration chaque semaine.
 
 Écrivez-nous à [contact@svdatcore.com](mailto:contact@svdatcore.com) ou par le [formulaire de contact](https://svdatcore.com/fr/contact). Nous répondons sous 24 heures, les jours ouvrables.
-
-## D'où vient le nom
-
-« SV » vient de Saint-Vil, le nom de la fondatrice, [Angie-Reyna Leddycia Saint-Vil](https://github.com/Leddycia). « DatCore » réunit Digital, Architecture, Technology et Core, le noyau. Le projet est né à Delmas sous le nom de Lakou Systems.
