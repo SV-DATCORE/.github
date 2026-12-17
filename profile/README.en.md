@@ -31,7 +31,8 @@ We design, deliver and improve projects for our clients, and we build our own to
 | [Artificial intelligence](https://svdatcore.com/en/services/intelligence-artificielle) | Process automation, predictive analytics, agents |
 | [Cybersecurity](https://svdatcore.com/en/services/cybersecurite) | Audits, infrastructure hardening |
 | [Data and analytics](https://svdatcore.com/en/services/data-analytics) | Dashboards, data pipelines |
-| [GovTech and social impact](https://svdatcore.com/en/services/govtech) | Citizen platforms, online public services |
+
+We serve companies, public institutions, NGOs, schools and startups. The public sector and NGOs have a [dedicated offer](https://svdatcore.com/en/services/govtech) with its own pricing.
 
 ## Working with us
 

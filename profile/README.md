@@ -31,7 +31,8 @@ Nous concevons, livrons et faisons évoluer des projets pour nos clients, et nou
 | [Intelligence artificielle](https://svdatcore.com/fr/services/intelligence-artificielle) | Automatisation de processus, analyse prédictive, agents |
 | [Cybersécurité](https://svdatcore.com/fr/services/cybersecurite) | Audits, sécurisation d'infrastructures |
 | [Data et analytics](https://svdatcore.com/fr/services/data-analytics) | Tableaux de bord, pipelines de données |
-| [GovTech et impact social](https://svdatcore.com/fr/services/govtech) | Plateformes citoyennes, services publics en ligne |
+
+Nos services s'adressent aux entreprises, aux institutions publiques, aux ONG, aux écoles et aux startups. Le secteur public et les ONG ont une [offre dédiée](https://svdatcore.com/fr/services/govtech), avec ses propres tarifs.
 
 ## Travailler avec nous
 
